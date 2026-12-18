@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raj Kadam</title>
+<meta name="claude:search" content="A one-page personal website for Raj Kadam, a CXO consultant and innovation evangelist in Mumbai. Visitors read his experience, education and skills, and follow a link to his LinkedIn profile. Minimal dark design with a round portrait, thin lines, a crimson accent and gentle animation. Also called a profile page, portfolio or online resume.">
+<meta name="description" content="Raj Kadam is a CXO consultant and innovation evangelist for the Aegis Graham Bell Award and Bharat AI Innovation, based in Mumbai, India.">
+<meta name="theme-color" content="#141016">
+<meta property="og:title" content="Raj Kadam, CXO consultant">
+<meta property="og:description" content="Aegis Graham Bell Award and Bharat AI Innovation. Mumbai, India.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="images/portrait.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="band">
+  <a class="name" href="#top">Raj Kadam</a>
+  <nav aria-label="Main">
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero band" id="top">
+    <div>
+      <h1><span class="mask"><span>Raj</span></span> <span class="mask"><span>Kadam</span></span></h1>
+      <p class="lead">CXO consultant and innovation evangelist for the Aegis Graham Bell Award and Bharat AI Innovation, based in Mumbai.</p>
+      <a class="button" href="https://www.linkedin.com/in/raj-kadam-a679b228a/" target="_blank" rel="noopener">Message Raj on LinkedIn</a>
+    </div>
+    <div class="portrait">
+      <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/><circle class="arc" cx="100" cy="100" r="98" pathLength="100"/></svg>
+      <div><img src="images/portrait.png" width="380" height="380" alt="Raj Kadam in a charcoal suit and white shirt at an awards event"></div>
+    </div>
+  </section>
+
+  <section class="band" id="experience">
+    <h2>Experience</h2>
+    <ol>
+      <li>
+        <p class="date">Jul 2025 – Present</p>
+        <div>
+          <h3>Innovation Evangelist, AGBA and Bharat AI Innovation</h3>
+          <p>Aegis Graham Bell Award, full-time</p>
+          <p>Innovation ecosystem, corporate engagement and brand promotion.</p>
+        </div>
+      </li>
+      <li>
+        <p class="date">May 2024 – Jun 2024</p>
+        <div>
+          <h3>Sales Intern</h3>
+          <p>Anchor, internship</p>
+        </div>
+      </li>
+    </ol>
+    <figure>
+      <div><img src="images/awards-night.jpg" width="1490" height="490" alt="A large group on stage holding trophies and framed certificates at the 13th Annual Aegis Graham Bell Awards"></div>
+      <figcaption>The 13th Annual Aegis Graham Bell Awards</figcaption>
+    </figure>
+  </section>
+
+  <section class="band" id="education">
+    <h2>Education</h2>
+    <ol>
+      <li>
+        <p class="date">Aug 2023 – Mar 2025</p>
+        <div>
+          <h3>Post Graduation Diploma in Management, Marketing</h3>
+          <p>Chetana’s Institute of Management &amp; Research</p>
+        </div>
+      </li>
+      <li>
+        <p class="date">Jun 2017 – Apr 2020</p>
+        <div>
+          <h3>Bachelor in Management Studies, Human Resources Management and Services</h3>
+          <p>Anna Leela Shobha Jayaram Shetty College of Commerce and Economics</p>
+          <p>Grade A</p>
+        </div>
+      </li>
+      <li>
+        <p class="date">Jun 2014 – Mar 2016</p>
+        <div>
+          <h3>HSC, Commerce</h3>
+          <p>Arathi Shashikiran Shetty Junior College</p>
+          <p>Grade A</p>
+        </div>
+      </li>
+      <li>
+        <p class="date">Jun 2012 – Apr 2014</p>
+        <div>
+          <h3>SSC</h3>
+          <p>General Education Academy</p>
+          <p>Grade A</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="band" id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>From the Aegis Graham Bell Award</h3>
+        <ul><li>Marketing Strategy</li><li>Marketing Management</li><li>Negotiation</li><li>Sales</li></ul>
+      </div>
+      <div>
+        <h3>From Chetana’s Institute</h3>
+        <ul><li>Digital Marketing</li><li>Online Marketing</li><li>Advertising</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact band" id="contact">
+    <h2>Get in touch</h2>
+    <a class="button" href="https://www.linkedin.com/in/raj-kadam-a679b228a/" target="_blank" rel="noopener">Message Raj on LinkedIn</a>
+  </section>
+</main>
+
+<footer class="band">
+  <span>Raj Kadam</span>
+  <span>Mumbai, Maharashtra, India</span>
+</footer>
+
+<script>
+{
+  // Rows below the first screen ease in once as they are reached.
+  // Without script, or with reduced motion, everything is simply shown.
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!calm && 'IntersectionObserver' in window) {
+    const items = document.querySelectorAll('h2, ol > li, figure, .skills li, .contact .button');
+    const seen = new IntersectionObserver(entries => {
+      let i = 0;
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        e.target.style.setProperty('--delay', Math.min(i++ * 70, 420) + 'ms');
+        e.target.classList.add('in');
+        seen.unobserve(e.target);
+      }
+    }, { rootMargin: '0px 0px -8% 0px' });
+    for (const el of items) { el.classList.add('rise'); seen.observe(el); }
+  }
+}
+</script>
+</body>
+</html>
